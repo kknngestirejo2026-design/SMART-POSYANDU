@@ -66,7 +66,7 @@ import type {
 } from "@/types/database";
 
 export default function DashboardPage() {
-  const { user, isAdmin, isKader, isParent } = useAuth();
+  const { user, isAdmin, isParent } = useAuth();
   const [loading, setLoading] = useState(true);
   const [children, setChildren] = useState<Child[]>([]);
   const [mothers, setMothers] = useState<PregnantMother[]>([]);
